@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #202329;
+    color: white;
+}
+
+header {
+    background-color: #97ce4c;
+    padding: 20px;
+    text-align: center;
+    color: #202329;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    margin: 0;
+}
+
+.grid-contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.tarjeta {
+    background-color: #3c3e44;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: scale(1.03);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.tarjeta .contenido {
+    padding: 15px;
+}
+
+.tarjeta h2 {
+    margin: 0 0 10px;
+    font-size: 1.3rem;
+}
+
+.tarjeta p {
+    margin: 5px 0;
+}
+
+.Alive {
+    color: #55cc44;
+    font-weight: bold;
+}
+
+.Dead {
+    color: #d63d2e;
+    font-weight: bold;
+}
+
+.unknown {
+    color: #f0ad4e;
+    font-weight: bold;
+}
